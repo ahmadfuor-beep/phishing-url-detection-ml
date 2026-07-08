@@ -1,0 +1,141 @@
+# Phishing URL Detection using Machine Learning:
+
+## Student :
+Ahmad Fauor - Computer Science-
+Data Science in Cybersecurity Final Project.
+
+## Project Description
+
+This project focuses on phishing URL detection using machine learning techniques.
+
+The goal is to reproduce and critically extend an existing phishing detection project by using a public phishing URL dataset, performing exploratory data analysis, applying feature engineering, training multiple classification models, and evaluating their performance using cybersecurity-relevant metrics.
+
+The project investigates whether machine learning models can accurately distinguish between legitimate and phishing URLs based on extracted URL and webpage features.
+
+## Selected Source
+
+The selected source for this project is:
+
+**Phishing Attack Detection using Machine Learning**
+
+Original GitHub repository:  
+https://github.com/RimTouny/Phishing-Attack-Detection-using-Machine-Learning
+
+The original project proposes a machine learning approach for detecting phishing URLs using extracted URL-based and webpage-based features.
+
+## Dataset
+
+The original repository did not include the dataset file directly and used a local file path, which created a reproducibility issue.
+
+For this project, the following public dataset was used instead:
+
+**PhiUSIIL Phishing URL Dataset**
+
+Dataset source:  
+https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset
+
+The dataset contains URL and webpage features, together with a binary target label indicating whether a URL is phishing or legitimate.
+
+## Project Structure
+
+Cyber-Project/
+│
+├── data/
+│   └── PhiUSIIL_Phishing_URL_Dataset.csv
+├── figures/
+├── models/
+├── notebooks/
+│   └── phishing_detection_project.ipynb
+├── report/
+│   └── report.pdf
+├── README.md
+├── requirements.txt
+
+
+
+*************************************************************
+## Methods:
+
+The notebook includes the following steps:
+1. Dataset loading and inspection
+2. Missing value and duplicate analysis
+3. Exploratory Data Analysis
+4. Feature engineering
+5. Train-test split
+6. Feature scaling
+7. Model training
+8. Model comparison
+9. Hyperparameter tuning
+10. Feature importance analysis
+11. Cross-validation
+12. Feature ablation study
+13. ROC curve analysis
+14. Error analysis
+15. Critical evaluation and conclusions
+*************************************************************
+
+## Models Used:
+
+The following machine learning models were trained and evaluated:
+A- Logistic Regression
+B- Decision Tree
+C- Random Forest
+D- Optimized Random Forest using GridSearchCV
+*************************************************************
+
+## Evaluation Metrics :
+
+The models were evaluated using:
+Accuracy
+Precision
+Recall
+F1 Score
+Matthews Correlation Coefficient
+ROC-AUC
+Confusion Matrix
+
+These metrics were selected because phishing detection is a
+cybersecurity classification problem where both
+false positives and false negatives have practical consequences.
+
+*************************************************************
+## How to Run ?
+
+1. Clone or download this repository.
+2. Install the required Python packages:
+           pip install -r requirements.txt
+
+3. Make sure the dataset is located in:
+         data/PhiUSIIL_Phishing_URL_Dataset.csv
+
+4. Open the notebook:
+        notebooks/phishing_detection_project.ipynb
+
+5. Run the notebook cells from top to bottom.
+*************************************************************
+
+## Reproducibility Notes :
+
+A major limitation of the original project was that the dataset was not included directly in the repository and
+the notebook used a hard-coded local file path.
+This project improves reproducibility by using a public dataset
+organizing the project files clearly,
+and documenting the required execution steps.
+*************************************************************
+
+## Main Findings :
+
+The trained models achieved very high performance, especially Decision Tree and
+Random Forest models.
+However, the unusually strong results suggest that the dataset may contain highly informative features that make the classification task relatively easy. Therefore,
+real-world deployment should be further tested on
+*************************************************************
+
+## Future Improvements :
+
+* Possible future improvements include:
+1) Testing the models on additional phishing datasets
+2) Adding NLP-based features from URL text and webpage titles
+3) Evaluating the model on newly collected real-world phishing URLs
+4) Performing deeper analysis of potential data leakage
+5) Deploying the model as a simple phishing detection web application
